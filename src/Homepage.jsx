@@ -8,7 +8,7 @@ export default function Homepage() {
       }}
     >
       <h1 style={{ color: '#05102C', marginBottom: '40px' }}>
-        Placeholder text for homepage
+        Welcome to my website!
       </h1>
 
       
