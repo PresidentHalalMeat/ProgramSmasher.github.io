@@ -1,4 +1,3 @@
-import React from 'react';
 export default function Homepage() {
   const goToAboutPage = () => {
     window.history.pushState({}, '', '/about');
