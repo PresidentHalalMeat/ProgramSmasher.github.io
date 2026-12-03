@@ -2,22 +2,27 @@ import React from 'react';
 import { createRoot } from 'react-dom/client';
 import Homepage from './Homepage.jsx';
 import Aboutpage from './Aboutpage.jsx';
+import Projectspage from './Projectspage.jsx';
 
 function App() {
-  const [isAboutPage, setIsAboutPage] = React.useState(
-    window.location.pathname === '/about'
-  );
+  const [pathname, setPathname] = React.useState(window.location.pathname);
 
   React.useEffect(() => {
     const handleRouteChange = () => {
-      setIsAboutPage(window.location.pathname === '/about');
+      setPathname(window.location.pathname);
     };
 
     window.addEventListener('popstate', handleRouteChange);
     return () => window.removeEventListener('popstate', handleRouteChange);
   }, []);
 
-  return isAboutPage ? <Aboutpage /> : <Homepage />;
+  if (pathname === '/about') {
+    return <Aboutpage />;
+  }
+  if (pathname === '/projects') {
+    return <Projectspage />;
+  }
+  return <Homepage />;
 }
 
 createRoot(document.getElementById('root')).render(
