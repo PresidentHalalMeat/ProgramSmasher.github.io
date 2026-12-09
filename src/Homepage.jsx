@@ -12,12 +12,12 @@ export default function Homepage() {
     <main
       style={{
         minHeight: '100vh',
-        backgroundColor: 'white',
+        backgroundColor: 'darkblue',
         padding: '24px'
       }}
     >
-      <h1 style={{ color: '#05102C', marginBottom: '40px' }}>
-        Welcome to my website!
+      <h1 style={{fontFamily: 'Arial, sans-serif', fontWeight: 'bold', color: '#ffffff', marginBottom: '40px' }}>
+        Hello! I'm Tarun, and this is my website!
         <div style={{ fontSize: '24px', color: '#124cdf', marginTop: '20px' }}>
           <button onClick={goToAboutPage}>About</button>
           <button onClick={goToProjectsPage}>Projects</button>

@@ -3,14 +3,22 @@ export default function Aboutpage() {
     <main
       style={{
         minHeight: '100vh',
-        backgroundColor: 'white',
+        backgroundColor: 'darkblue',
         padding: '24px'
       }}
     >
-      <h1 style={{ color: '#05102C', marginBottom: '40px' }}>
+      <h1 style={{fontFamily: 'Arial, sans-serif', fontWeight: 'bold', color: '#ffffff', marginBottom: '40px' }}>
+        <div>
+          <button onClick={() => {
+            window.history.pushState({}, '', '/');
+            window.dispatchEvent(new PopStateEvent('popstate'));
+          }}>
+            Go to Homepage
+          </button>
+        </div>
         About Me
       </h1>
-      <p style={{ fontSize: '18px', color: '#333' }}>
+      <p style={{ fontSize: '18px', color: '#ffffff' }}>
         I am a passionate developer with experience in building web applications.
       </p>
     </main>
