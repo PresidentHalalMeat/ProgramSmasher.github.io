@@ -1,3 +1,5 @@
+import { navigateTo } from './navigation.js';
+
 export default function Aboutpage() {
   return (
     <main
@@ -9,10 +11,7 @@ export default function Aboutpage() {
     >
       <h1 style={{fontFamily: 'Arial, sans-serif', fontWeight: 'bold', color: '#ffffff', marginBottom: '40px' }}>
         <div>
-          <button onClick={() => {
-            window.history.pushState({}, '', '/');
-            window.dispatchEvent(new PopStateEvent('popstate'));
-          }}>
+          <button onClick={() => navigateTo('/')}>
             Go to Homepage
           </button>
         </div>
