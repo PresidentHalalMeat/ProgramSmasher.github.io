@@ -3,7 +3,6 @@ import { createRoot } from 'react-dom/client';
 import Homepage from './Homepage.jsx';
 import Aboutpage from './Aboutpage.jsx';
 import Projectspage from './Projectspage.jsx';
-import PortfolioPage from './PortfolioPage.jsx';
 import { getCurrentRoute } from './navigation.js';
 
 function App() {
@@ -23,9 +22,6 @@ function App() {
   }
   if (pathname === '/projects') {
     return <Projectspage />;
-  }
-  if (pathname === '/portfolio') {
-    return <PortfolioPage />;
   }
   return <Homepage />;
 }

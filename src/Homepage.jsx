@@ -18,7 +18,6 @@ export default function Homepage() {
       <div style={{ fontSize: '24px', color: '#124cdf', marginTop: '20px' }}>
         <button onClick={() => navigateTo('/about')}>About</button>
         <button onClick={() => navigateTo('/projects')}>Projects</button>
-        <button onClick={() => navigateTo('/portfolio')}>GitHub Portfolio</button>
       </div>
 
       <div style={{ height: '1500px' }}></div>

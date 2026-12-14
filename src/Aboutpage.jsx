@@ -17,9 +17,6 @@ export default function Aboutpage() {
           <button onClick={() => navigateTo('/projects')}>
             Go to Projects
           </button>
-          <button onClick={() => navigateTo('/portfolio')}>
-            Go to GitHub Portfolio
-          </button>
         </div>
         About Me
       </h1>
