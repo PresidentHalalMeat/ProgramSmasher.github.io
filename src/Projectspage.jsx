@@ -1,5 +1,5 @@
 import { navigateTo } from './navigation.js';
-
+import careerhelpi from './careerhelpi.png';
 export default function Projectspage() {
     return (
     <main
@@ -23,6 +23,11 @@ export default function Projectspage() {
           Collaborated with a team of developers to create a website that helps students find
           career opportunities based on their skills and interests using ChatGPT API.
         </p>
+        <img
+          src={careerhelpi}
+          alt="Career Helpi"
+          style={{ maxWidth: '100%', height: '300px', marginBottom: '20px' }}
+        />
       </section>
       <section>
         <h2 style={{ color: '#ffffff', marginBottom: '20px' }}>Sensify Website Redesign</h2>
@@ -35,7 +40,7 @@ export default function Projectspage() {
         <h2 style={{ color: '#ffffff', marginBottom: '20px' }}>Discord Bot Development</h2>
         <p style={{ color: '#ffffff', marginBottom: '20px' }}>
           Collaborated with a team of developers to maintain and develop channels for a discord bot
-          used by a community of over 4,00 users.
+          used by a community of over 4000 users.
         </p>
       </section>
       <section>

@@ -13,7 +13,7 @@ export default function Homepage() {
         Hello! I'm Tarun.
       </h1>
       <h2 style={{ fontSize: '20px', color: '#ffffff', marginTop: '10px' }}>
-        Welcome to my personal website.
+        Welcome to my website.
       </h2>
       <div style={{ fontSize: '24px', color: '#124cdf', marginTop: '20px' }}>
         <button onClick={() => navigateTo('/about')}>About</button>
